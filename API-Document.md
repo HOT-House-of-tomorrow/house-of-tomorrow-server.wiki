@@ -32,7 +32,7 @@
 ### comment
 | comment | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **write** | /api/comment/write  | post |   | object: <br/>```{ postId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ writeComment : true }``` | code:500 <br/> Content: <br/>```{ writeComment : false, commentId : int }``` |
+| **write** | /api/comment/write  | post |   | object: <br/>```{ postId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ writeComment : true, commentId : int }``` | code:500 <br/> Content: <br/>```{ writeComment : false }``` |
 | **update** | /api/comment/update  | post |   | object: <br/>```{ postId: int, commentId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ updateComment: true }``` | code:500 <br/> Content: <br/>```{ updateComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
 | **delete** | /api/comment/delete  | post |   | object: <br/>```{ postId: int, commentId: int }``` | code:200 <br/> Content: <br/>```{ deleteComment: true }``` | code:500 <br/> Content: <br/>```{ deleteComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
 
