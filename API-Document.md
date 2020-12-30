@@ -15,12 +15,12 @@
 ### auth
 | auth | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **login** | /auth/auth/login  | post |   | object: <br/>```{ oAuth: int, email: string }``` | code:200 <br/> Content: <br/>```{ loginSuccess: true }``` | code:500 <br/> Content: <br/>```{ loginSuccess: false }``` |
-| **logout** | /auth/auth/logout  | get |   |  | code:200 <br/> Content: <br/>```{ logoutSuccess : true }``` | code:500 <br/> Content: <br/>```{ logoutSuccess: false }``` |
-| **deleteuser** | /auth/auth/deleteuser  | get |   |  | code:200 <br/> Content: ```{ deleteSuccess : true }``` | code:500 <br/> Content: <br/>```{ deleteSuccess: false }``` |
-| **getuser** | /auth/auth/getuser  | get |   |  | code:200 <br/> Content: <br/>```{ nickname : string, email: string, profileImg: string, introduction: string  }``` | code:500 <br/> Content: <br/>```{ getUserSeccess: false }``` |
-| **updateuser** | /auth/auth/updateuser  | post |   | object: <br/>```{ nickname: string, profileImg: string, likepost: string, introduction: string  }``` | code:200 <br/> Content: <br/>```{ updateSeccess: true }``` | code:500 <br/> Content: <br/>```{ updateSeccess: false }``` <br/> Content: <br/> ```{ updateSeccess: false, message: 'It is an existing nickname' }```|
-| **isAuth** | /auth/auth/isAuth  | get |   |  | code:200 <br/> Content: <br/> ```{ email : string, nickname : string, profileImg : string isAuth : true  }``` | code:500 <br/> Content:<br/> ```{ isAuth: false }``` |
+| **login** | /api/auth/login  | post |   | object: <br/>```{ oAuth: int, email: string }``` | code:200 <br/> Content: <br/>```{ loginSuccess: true }``` | code:500 <br/> Content: <br/>```{ loginSuccess: false }``` |
+| **logout** | /api/auth/logout  | get |   |  | code:200 <br/> Content: <br/>```{ logoutSuccess : true }``` | code:500 <br/> Content: <br/>```{ logoutSuccess: false }``` |
+| **deleteuser** | /api/auth/deleteuser  | get |   |  | code:200 <br/> Content: ```{ deleteSuccess : true }``` | code:500 <br/> Content: <br/>```{ deleteSuccess: false }``` |
+| **getuser** | /api/auth/getuser  | get |   |  | code:200 <br/> Content: <br/>```{ nickname : string, email: string, profileImg: string, introduction: string  }``` | code:500 <br/> Content: <br/>```{ getUserSeccess: false }``` |
+| **updateuser** | /api/auth/updateuser  | post |   | object: <br/>```{ nickname: string, profileImg: string, likepost: string, introduction: string  }``` | code:200 <br/> Content: <br/>```{ updateSeccess: true }``` | code:500 <br/> Content: <br/>```{ updateSeccess: false }``` <br/> Content: <br/> ```{ updateSeccess: false, message: 'It is an existing nickname' }```|
+| **isAuth** | /api/auth/isAuth  | get |   |  | code:200 <br/> Content: <br/> ```{ email : string, nickname : string, profileImg : string isAuth : true  }``` | code:500 <br/> Content:<br/> ```{ isAuth: false }``` |
 --- 
 ### mypage
 | mypage | URL | Method | URL Params | Data Params |Success Response | Error Response |
@@ -32,15 +32,15 @@
 ### comment
 | comment | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **write** | /auth/comment/write  | post |   | object: <br/>```{ postId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ writeComment : true }``` | code:500 <br/> Content: <br/>```{ writeComment : false }``` |
-| **update** | /auth/comment/update  | post |   | object: <br/>```{ postId: int, commentId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ updateComment: true }``` | code:500 <br/> Content: <br/>```{ updateComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
-| **delete** | /auth/comment/delete  | post |   | object: <br/>```{ postId: int, commentId: int }``` | code:200 <br/> Content: <br/>```{ deleteComment: true }``` | code:500 <br/> Content: <br/>```{ deleteComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
+| **write** | /api/comment/write  | post |   | object: <br/>```{ postId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ writeComment : true }``` | code:500 <br/> Content: <br/>```{ writeComment : false, commentId : int }``` |
+| **update** | /api/comment/update  | post |   | object: <br/>```{ postId: int, commentId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ updateComment: true }``` | code:500 <br/> Content: <br/>```{ updateComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
+| **delete** | /api/comment/delete  | post |   | object: <br/>```{ postId: int, commentId: int }``` | code:200 <br/> Content: <br/>```{ deleteComment: true }``` | code:500 <br/> Content: <br/>```{ deleteComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
 
 ---
 ### lobby
 | lobby | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **filter** | /api/lobby/filter  | get | ```?acreage=int``` <br/> ```?housingType=int``` <br/> ```?space=int``` <br/> ```?color=int```  |  | code:200 <br/> Content: <br/>```{ results: [] }``` | code:404 <br/> Content: <br/>```{ postLoad : false }``` |
+| **filter** | /api/lobby/filter  | get | ```?acreage=int``` <br/> ```?housingType=int``` <br/> ```?space=int``` <br/> ```?color=int``` <br/> ```?sort=best``` <br/> ```?sort=recent```  |  | code:200 <br/> Content: <br/>```{ results: [] }``` | code:404 <br/> Content: <br/>```{ postLoad : false }``` |
 | **getposts** | /api/lobby/getposts  | get |   |   | code:200 <br/> Content: <br/>```{ results : [] }``` | code:404 <br/> Content: <br/>```{ postLoad: false }```|
 | **likepost** | /api/lobby/likepost  | post |   | object: <br/>```{ postId: int }``` | code:200 <br/> Content: <br/>```{ updateSuccess: true }``` | code:500 <br/> Content: <br/>```{ updateSuccess: false }```| 
 
