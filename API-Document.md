@@ -25,8 +25,8 @@
 ### mypage
 | mypage | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **getpost** | /auth/mypage/getpost  | get |   |  | code:200 <br/> Content: <br/>```{ getMyPost: true, post: [] }``` or <br/>```{ message: 'no post' }``` | code:500 <br/> Content: <br/>```{ getMyPost: false }``` |
-| **getlikepost** | /auth/mypage/getlikepost  | get |   |  | code:200 <br/> Content: <br/>```{ getlikepost: true, post: [] }``` or <br/>```{ message: 'no like post' }``` | code:500 <br/> Content: <br/>```{ getlikepost: false }``` |
+| **getpost** | /api/mypage/getpost  | get |   |  | code:200 <br/> Content: <br/>```{ getMyPost: true, post: [] }``` or <br/>```{ message: 'no post' }``` | code:500 <br/> Content: <br/>```{ getMyPost: false }``` |
+| **getlikepost** | /api/mypage/getlikepost  | get |   |  | code:200 <br/> Content: <br/>```{ getlikepost: true, post: [] }``` or <br/>```{ message: 'no like post' }``` | code:500 <br/> Content: <br/>```{ getlikepost: false }``` |
 
 --- 
 ### comment
