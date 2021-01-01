@@ -48,7 +48,7 @@
 ### post
 | lobby | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **write** | /api/post/write  | post |   | object: <br/>```{ acreage: int, housingType: int, space: int, color: int, description: string, roomImage: string, date : string }``` | code:200 <br/> Content: <br/>```{ posting: true }``` | code:500 <br/> Content: <br/>```{ posting : false }``` |
+| **write** | /api/post/write  | post |   | object: <br/>```{ acreage: int, housingType: int, space: int, color: int, description: string, roomImage: string, date : string }``` | code:200 <br/> Content: <br/>```{ posting: true, postId : int }``` | code:500 <br/> Content: <br/>```{ posting : false }``` |
 | **read** | /api/post/read  | get |   | object: <br/>```{postId: int}```  | code:200 <br/> Content: <br/>```{ results : {} }``` | code:404 <br/> Content: <br/>```{ postRead: false }```|
 | **update** | /api/post/update  | post |   | object: <br/>```{ postId: int, acreage: int, housingType: int, space: int, description: string, roomImage: string, color: int, date: string  }``` | code:200 <br/> Content: <br/>```{ postUpdate: true }``` | code:500 <br/> Content: <br/>```{ postUpdate: false }```| 
 | **delete** | /api/post/delete  | post |   | object: <br/>```{ postId: int }``` | code:200 <br/> Content: <br/>```{ postDeleted: true }``` | code:500 <br/> Content: <br/>```{ postDeleted: false }```| 
