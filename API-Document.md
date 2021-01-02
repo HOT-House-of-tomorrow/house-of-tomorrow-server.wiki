@@ -20,19 +20,19 @@
 | **deleteuser** | /api/auth/deleteuser  | get |   |  | code:200 <br/> Content: ```{ deleteSuccess : true }``` | code:500 <br/> Content: <br/>```{ deleteSuccess: false }``` |
 | **getuser** | /api/auth/getuser  | get |   |  | code:200 <br/> Content: <br/>```{ nickname : string, email: string, profileImg: string, introduction: string  }``` | code:500 <br/> Content: <br/>```{ getUserSeccess: false }``` |
 | **updateuser** | /api/auth/updateuser  | post |   | object: <br/>```{ nickname: string, profileImg: string, likepost: string, introduction: string  }``` | code:200 <br/> Content: <br/>```{ updateSeccess: true }``` | code:500 <br/> Content: <br/>```{ updateSeccess: false }``` <br/> Content: <br/> ```{ updateSeccess: false, message: 'It is an existing nickname' }```|
-| **isAuth** | /api/auth/isAuth  | get |   |  | code:200 <br/> Content: <br/> ```{ email : string, nickname : string, profileImg : string isAuth : true  }``` | code:500 <br/> Content:<br/> ```{ isAuth: false }``` |
+| **isAuth** | /api/auth/isAuth  | get |  |  | code:200 <br/> Content: <br/> ```{ email : string, nickname : string, profileImg : string isAuth : true  }``` | code:500 <br/> Content:<br/> ```{ isAuth: false }``` |
 --- 
 ### mypage
 | mypage | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **getpost** | /api/mypage/getpost  | get |   |  | code:200 <br/> Content: <br/>```{ getMyPost: true, post: [] }``` or <br/>```{ message: 'no post' }``` | code:500 <br/> Content: <br/>```{ getMyPost: false }``` |
-| **getlikepost** | /api/mypage/getlikepost  | get |   |  | code:200 <br/> Content: <br/>```{ getlikepost: true, post: [] }``` or <br/>```{ message: 'no like post' }``` | code:500 <br/> Content: <br/>```{ getlikepost: false }``` |
+| **getpost** | /auth/mypage/getpost/:userId  | get | ```userId=integer```  |  | code:200 <br/> Content: <br/>```{ getMyPost: true, post: [], userInfo: { nickname: string, profileImg: string, introduction: string } }``` or <br/>```{ message: 'no post' }``` | code:500 <br/> Content: <br/>```{ getMyPost: false }``` |
+| **getlikepost** | /auth/mypage/getlikepost  | get |   |  | code:200 <br/> Content: <br/>```{ getlikepost: true, post: [] }``` or <br/>```{ message: 'no like post' }``` | code:500 <br/> Content: <br/>```{ getlikepost: false }``` |
 
 --- 
 ### comment
 | comment | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
-| **write** | /api/comment/write  | post |   | object: <br/>```{ postId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ writeComment : true, commentId : int }``` | code:500 <br/> Content: <br/>```{ writeComment : false }``` |
+| **write** | /api/comment/write  | post |   | object: <br/>```{ postId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ writeComment : true }``` | code:500 <br/> Content: <br/>```{ writeComment : false, commentId : int }``` |
 | **update** | /api/comment/update  | post |   | object: <br/>```{ postId: int, commentId: int, comment: string, date: string }``` | code:200 <br/> Content: <br/>```{ updateComment: true }``` | code:500 <br/> Content: <br/>```{ updateComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
 | **delete** | /api/comment/delete  | post |   | object: <br/>```{ postId: int, commentId: int }``` | code:200 <br/> Content: <br/>```{ deleteComment: true }``` | code:500 <br/> Content: <br/>```{ deleteComment: false }```  <br/> code:400 <br/> Content: ```{ message: 'You are not the author of the comment' }``` |
 
