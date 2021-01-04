@@ -5,5 +5,7 @@
   - [DataBase chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/DataBase-chart)
   - [Flow chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Flow-chart)
   - [Stack chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Stack-chart)
+  - [Wire frame](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Wire-frame)
+  - [Components document (React)](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Components-document-(React))
   - [API Document](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/API-Document)
   - [Demo video](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Demo-video)
