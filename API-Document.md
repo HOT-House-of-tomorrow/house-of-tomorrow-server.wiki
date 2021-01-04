@@ -18,8 +18,8 @@
 | **login** | /api/auth/login  | post |   | object: <br/>```{ oAuth: int, email: string }``` | code:200 <br/> Content: <br/>```{ loginSuccess: true }``` | code:500 <br/> Content: <br/>```{ loginSuccess: false }``` |
 | **deleteuser** | /api/auth/deleteuser  | get |   |  | code:200 <br/> Content: ```{ deleteSuccess : true }``` | code:500 <br/> Content: <br/>```{ deleteSuccess: false }``` |
 | **getuser** | /api/auth/getuser  | get |   |  | code:200 <br/> Content: <br/>```{ nickname : string, email: string, profileImg: string, introduction: string  }``` | code:500 <br/> Content: <br/>```{ getUserSeccess: false }``` |
-| **updateuser** | /api/auth/updateuser  | post |   | object: <br/>```{ nickname: string, profileImg: string, likepost: string, introduction: string  }``` | code:200 <br/> Content: <br/>```{ updateSeccess: true }``` | code:500 <br/> Content: <br/>```{ updateSeccess: false }``` <br/> Content: <br/> ```{ updateSeccess: false, message: 'It is an existing nickname' }```|
-| **isAuth** | /api/auth/isAuth  | get |  |  | code:200 <br/> Content: <br/> ```{ email : string, nickname : string, profileImg : string isAuth : true  }``` | code:500 <br/> Content:<br/> ```{ isAuth: false }``` |
+| **updateuser** | /api/auth/updateuser  | post |   | object: <br/>```{ nickname: string, profileImg: string, introduction: string  }``` | code:200 <br/> Content: <br/>```{ updateSeccess: true }``` | code:500 <br/> Content: <br/>```{ updateSeccess: false }``` <br/> Content: <br/> ```{ updateSeccess: false, message: 'It is an existing nickname' }```|
+| **isAuth** | /api/auth/isAuth  | get |  |  | code:200 <br/> Content: <br/> ```{ token, email : string, nickname : string, profileImg : string isAuth : true  }``` | code:500 <br/> Content:<br/> ```{ isAuth: false }``` |
 --- 
 ### mypage
 | mypage | URL | Method | URL Params | Data Params |Success Response | Error Response |
@@ -57,4 +57,4 @@
 | uploadimg | URL | Method | URL Params | Data Params |Success Response | Error Response |
 | :-|   :----| :------| :----------| :-----------|:----------------| :--------------|
 | **uploadimg** | /api/utils/uploadimg  | post |   | object: <br/> ``` { postId: 0 (OR) int, } ``` <br/> ```postId: 0 => 프로필이미지 업로드시``` <br/> ```postId: int => 게시판이미지 업로드시``` | code:200 <br/> Content: <br/> ```{ imageUrl: string }``` | code:500 <br/> Content: <br/>```{ uploadImg : false }``` |
-| **deleteimg** | /api/utils/uploadimg/delete  | post |   | object: <br/> ```{ postId: 0 (OR) int, } ``` <br/> ```postId: 0 => 프로필이미지 삭제시``` <br/> ```postId: int => 게시판이미지 삭제시``` | code:200 <br/> Content: <br/> ```{ imageUrl: null }``` | code:500 <br/> Content: <br/> ```{ deleteImg : false }``` |
+| **delete** | /api/utils/uploadimg/delete  | post |   | object: <br/> ```{ postId: 0 (OR) int, } ``` <br/> ```postId: 0 => 프로필이미지 삭제시``` <br/> ```postId: int => 게시판이미지 삭제시``` | code:200 <br/> Content: <br/> ```{ imageUrl: null }``` | code:500 <br/> Content: <br/> ```{ deleteImg : false }``` |
