@@ -6,3 +6,4 @@
   - [Flow chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Flow-chart)
   - [Stack chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/Stack-chart)
   - [API Document](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/API-Document)
+  - [Demo video](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-server/wiki/API-Document)
