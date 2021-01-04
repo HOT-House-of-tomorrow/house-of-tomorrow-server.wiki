@@ -1,4 +1,6 @@
-## Client
+# Team 🔥
+
+## Client 🎨
 
 
 #### **박준형**
@@ -64,7 +66,7 @@
 
 
 ---
-## Server
+## Server ⚙️
 
 #### 강민구
 - [GitHub](https://github.com/min-gukang)
@@ -79,15 +81,15 @@
       - filter(filter) 요청 컨트롤 
       - 좋아요(likepost) 요청 컨트롤
   - 게시판 컨트롤러(Post)
-      - 게시판생성(write) 요청 컨트롤 
-      - 게시판조회(read) 요청 컨트롤
-      - 게시판수정(update) 요청 컨트롤 
-      - 게시판삭제(delete) 요청 컨트롤
+      - 게시판생성(write) 요청 
+      - 게시판조회(read) 요청 
+      - 게시판수정(update) 요청, 
+      - 게시판삭제(delete) 요청
   - 이미지 업로드(utils)
       - multer를 통한 s3버킷으로 이미지 저장(uploadimg)
   - 배포
      - 서버 배포(EC2 instance 생성 및 배포)
-     - RDS생성 및 환경설정
+     - rds 생성 및 환경설정
 
 
 #### 차혜연
