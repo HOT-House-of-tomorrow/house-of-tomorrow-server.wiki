@@ -70,46 +70,46 @@
 
 #### 강민구
 - [GitHub](https://github.com/min-gukang)
-- Position: Back-end
-- Stack: Node js, Express, Mysql, sequeilize, multer-s3, JSON-Web-Token, EC2, RDS
-- Contributions:
-  - API 및 DB스키마 설계(공통)
-  - MYSql-Sequelize-CLI 구성
+- **Position** : **Back-end**
+- **Stack** : Node js, Express, Mysql, sequeilize, multer-s3, JSON-Web-Token, EC2, RDS
+- **Contributions** :
+  - **API 및 DB스키마 설계**
+  - **MYSql-Sequelize-CLI 구성**
      - DB스키마를 토대로 model생성
-  - 메인화면 컨트롤러(lobby)
+  - **메인화면 컨트롤러(lobby)**
       - 모든포스트(getposts) 요청 컨트롤
       - filter(filter) 요청 컨트롤 
       - 좋아요(likepost) 요청 컨트롤
-  - 게시판 컨트롤러(Post)
+  - **게시판 컨트롤러(Post)**
       - 게시판생성(write) 요청 
       - 게시판조회(read) 요청 
       - 게시판수정(update) 요청, 
       - 게시판삭제(delete) 요청
-  - 이미지 업로드(utils)
+  - **이미지 업로드(utils)**
       - multer를 통한 s3버킷으로 이미지 저장(uploadimg)
-  - 배포
+  - **배포**
      - 서버 배포(EC2 instance 생성 및 배포)
      - rds 생성 및 환경설정
 
 
 #### 차혜연
 - [GitHub](https://github.com/HyeYeonCha)
-- Position: Back-end
-- Stack: Node.js, express.js, mysql, JSON-Web-Token, EC2
-- Contributions
-  - DB 설계 및 API 설계
-  - Routing 작업
-  - AWS EC2로 배포
-  - 인증 관련 API 작업 
+- **Position** : **Back-end**
+- **Stack** : Node.js, express.js, mysql, JSON-Web-Token, EC2
+- **Contributions** :
+  - **DB 설계 및 API 설계**
+  - **Routing 작업**
+  - **AWS EC2로 배포**
+  - **인증 관련 API 작업**
     - 회원 가입
     - 로그인
     - 유저 정보 가져오기
     - 유저 정보 수정
     - 회원탈퇴
-  - myPage 관련 API 작업
+  - **myPage 관련 API 작업**
     - 좋아요 누른 게시물들 가져오기
     - 특정 유저가 작성하나 게시물들 가져오기
-  - 댓글 관련 API 작업
+  - **댓글 관련 API 작업**
     - 댓글 작성
     - 댓글 수정
     - 댓글 삭제
